@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaneez Fatima | Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+
+  <!-- VIDEO MODAL -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div class="modal-title" id="modalTitle">Project Demo</div>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <iframe class="modal-video" id="modalVideo" src="" allowfullscreen allow="autoplay"></iframe>
+      <div class="modal-footer">
+        <a id="modalLive" href="#" target="_blank" class="proj-link">🌐 Live Website</a>
+        <a id="modalGithub" href="#" target="_blank" class="proj-link">💻 GitHub</a>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">KF.</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-tag">👋 Available for Hire</div>
+      <h1>Hi, I'm <span class="gradient-text">Kaneez Fatima</span></h1>
+      <div class="typing-wrapper">I build <span class="typed" id="typed"></span><span class="cursor"></span></div>
+      <p class="hero-desc">ADP graduate from Riphah International University with hands-on experience in full-stack web development. I love turning ideas into real, deployed web applications.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Hire Me</a>
+        <a href="https://drive.google.com/uc?export=download&id=1S0MKUqoTJQpYU1DWUyetOWsUxHLs7E94" 
+   class="btn-download" download>📄 Download CV</a>
+      </div>
+    </div>
+    <div class="hero-scroll"><div class="scroll-line"></div><span>Scroll</span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="reveal">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Passionate about building <span class="gradient-text">web experiences</span></h2>
+      <p class="about-text">I'm a Junior Web Developer specializing in MERN Stack. I've built and deployed 4 complete projects including a full-stack Real Estate Platform, E-Learning App, and WordPress websites.</p>
+      <p class="about-text">I enjoy connecting frontend with backend logic, managing databases, and deploying production-ready applications. Currently looking for a Junior Web Developer role.</p>
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-num">4+</div><div class="stat-label">Projects Built</div></div>
+        <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">Technologies</div></div>
+        <div class="stat-card"><div class="stat-num">2yr</div><div class="stat-label">Learning</div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="section-label">My Skills</div>
+      <h2 class="section-title" style="margin-bottom:32px;">Tech I <span class="gradient-text">Master</span></h2>
+      <div class="skill-item"><div class="skill-top"><span class="skill-name">React.js / JavaScript</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span class="skill-name">Node.js / Express.js</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span class="skill-name">MongoDB / Mongoose</span><span class="skill-pct">78%</span></div><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span class="skill-name">HTML / CSS / Tailwind</span><span class="skill-pct">90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+      <div class="skill-item"><div class="skill-top"><span class="skill-name">WordPress / Elementor</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+    </div>
+  </section>
+
+  <!-- SKILLS BADGES -->
+  <section class="skills-section" id="skills">
+    <div class="section-center reveal">
+      <div class="section-label">Technologies</div>
+      <h2 class="section-title">Tools I <span class="gradient-text">Work With</span></h2>
+      <div class="glow-divider"></div>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-badge"><div class="skill-icon">⚛️</div><div class="skill-badge-name">React.js</div></div>
+      <div class="skill-badge"><div class="skill-icon">🟢</div><div class="skill-badge-name">Node.js</div></div>
+      <div class="skill-badge"><div class="skill-icon">🚂</div><div class="skill-badge-name">Express.js</div></div>
+      <div class="skill-badge"><div class="skill-icon">🍃</div><div class="skill-badge-name">MongoDB</div></div>
+      <div class="skill-badge"><div class="skill-icon">🎨</div><div class="skill-badge-name">Tailwind</div></div>
+      <div class="skill-badge"><div class="skill-icon">🔐</div><div class="skill-badge-name">JWT Auth</div></div>
+      <div class="skill-badge"><div class="skill-icon">☁️</div><div class="skill-badge-name">Cloudinary</div></div>
+      <div class="skill-badge"><div class="skill-icon">▲</div><div class="skill-badge-name">Vercel</div></div>
+      <div class="skill-badge"><div class="skill-icon">🌐</div><div class="skill-badge-name">Netlify</div></div>
+      <div class="skill-badge"><div class="skill-icon">🐙</div><div class="skill-badge-name">GitHub</div></div>
+      <div class="skill-badge"><div class="skill-icon">📘</div><div class="skill-badge-name">WordPress</div></div>
+      <div class="skill-badge"><div class="skill-icon">🗄️</div><div class="skill-badge-name">Supabase</div></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects-section" id="projects">
+    <div class="section-center reveal">
+      <div class="section-label">My Work</div>
+      <h2 class="section-title">Recent <span class="gradient-text">Projects</span></h2>
+      <div class="glow-divider"></div>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Real Estate -->
+      <div class="project-card p1 reveal">
+        <div class="project-thumb" onclick="openModal('Real Estate Website', '1w1ETJBYVyRpbMo3zmqIo046HCil0KhKX', 'https://real-estate-websit.netlify.app', 'https://github.com/kaneezfatima123-af/real-estate-website')">
+          <div class="thumb-emoji float-anim">🏠</div>
+          <div class="play-btn"></div>
+          <div class="video-label">▶ Watch Demo</div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Cloudinary</span></div>
+          <div class="project-title">Real Estate Website</div>
+          <div class="project-desc">Full-stack property platform with image uploads, JWT authentication, property listings and admin panel.</div>
+          <div class="project-links">
+            <a href="https://real-estate-websit.netlify.app" target="_blank" class="proj-link">🌐 Live</a>
+            <a href="https://github.com/kaneezfatima123-af/real-estate-website" target="_blank" class="proj-link">💻 GitHub</a>
+            <span class="proj-link" style="cursor:pointer" onclick="openModal('Real Estate Website','1w1ETJBYVyRpbMo3zmqIo046HCil0KhKX','https://real-estate-websit.netlify.app','https://github.com/kaneezfatima123-af/real-estate-website')">🎬 Video</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- E-Learning -->
+      <div class="project-card p2 reveal">
+        <div class="project-thumb" onclick="openModal('E-Learning Platform', '1aifwcFa7zn0Lu5nxJe713dHeBPaqcQTm', 'https://fatima-elearning.netlify.app', 'https://github.com/kaneezfatima123-af/e-learning')">
+          <div class="thumb-emoji float-anim" style="animation-delay:0.5s">📚</div>
+          <div class="play-btn"></div>
+          <div class="video-label">▶ Watch Demo</div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">JavaScript</span></div>
+          <div class="project-title">E-Learning Platform</div>
+          <div class="project-desc">Full-stack educational web app for managing courses and users with backend and database connection.</div>
+          <div class="project-links">
+            <a href="https://fatima-elearning.netlify.app" target="_blank" class="proj-link">🌐 Live</a>
+            <a href="https://github.com/kaneezfatima123-af/e-learning" target="_blank" class="proj-link">💻 GitHub</a>
+            <span class="proj-link" style="cursor:pointer" onclick="openModal('E-Learning Platform','1aifwcFa7zn0Lu5nxJe713dHeBPaqcQTm','https://fatima-elearning.netlify.app','https://github.com/kaneezfatima123-af/e-learning')">🎬 Video</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Path Pic -->
+      <div class="project-card p3 reveal">
+        <div class="project-thumb" onclick="openModal('Path Pic App', '1JOIExX_ueLci5SfBuR73cVfVBNs95aMT', 'https://path-pic.netlify.app', 'https://github.com/kaneezfatima123-af/Path-Pic')">
+          <div class="thumb-emoji float-anim" style="animation-delay:1s">🖼️</div>
+          <div class="play-btn"></div>
+          <div class="video-label">▶ Watch Demo</div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">JavaScript</span><span class="tag">Supabase</span><span class="tag">Cloud DB</span></div>
+          <div class="project-title">Path Pic App</div>
+          <div class="project-desc">Dynamic web app for managing image paths with real-time Supabase cloud database operations.</div>
+          <div class="project-links">
+            <a href="https://path-pic.netlify.app" target="_blank" class="proj-link">🌐 Live</a>
+            <a href="https://github.com/kaneezfatima123-af/Path-Pic" target="_blank" class="proj-link">💻 GitHub</a>
+            <span class="proj-link" style="cursor:pointer" onclick="openModal('Path Pic App','1JOIExX_ueLci5SfBuR73cVfVBNs95aMT','https://path-pic.netlify.app','https://github.com/kaneezfatima123-af/Path-Pic')">🎬 Video</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Salon -->
+      <div class="project-card p4 reveal">
+        <div class="project-thumb" onclick="openModal('Fatima Salon Website', '1JrEtOo7AaukJ3Ri9BS8RNH0dmDPOkp6H', '#', 'https://github.com/kaneezfatima123-af')">
+          <div class="thumb-emoji float-anim" style="animation-delay:1.5s">💇</div>
+          <div class="play-btn"></div>
+          <div class="video-label">▶ Watch Demo</div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags"><span class="tag">WordPress</span><span class="tag">Elementor</span></div>
+          <div class="project-title">Fatima's Salon</div>
+          <div class="project-desc">Professional business website for a salon with clean layout, services display and modern branding.</div>
+          <div class="project-links">
+            <a href="https://github.com/kaneezfatima123-af" target="_blank" class="proj-link">💻 GitHub</a>
+            <span class="proj-link" style="cursor:pointer" onclick="openModal('Fatima Salon Website','1JrEtOo7AaukJ3Ri9BS8RNH0dmDPOkp6H','#','https://github.com/kaneezfatima123-af')">🎬 Video</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="reveal">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+      <div class="glow-divider"></div>
+      <p style="color:var(--muted);font-size:15px;margin-top:16px;">Looking for Junior Developer opportunities — feel free to reach out!</p>
+    </div>
+
+    <div class="contact-grid reveal">
+
+      <div class="contact-info-box">
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div class="contact-info">
+            <div class="label">Email</div>
+            <div class="value">kaneezfatima15078@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-info">
+            <div class="label">Phone</div>
+            <div class="value">+92 325 5341395</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-info">
+            <div class="label">Location</div>
+            <div class="value">Jaranwala, Pakistan</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🐙</div>
+          <div class="contact-info">
+            <div class="label">GitHub</div>
+            <div class="value">github.com/kaneezfatima123-af</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-box">
+        <div class="form-title">Send Me a Message 💬</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="fname" placeholder="Ali Ahmed" />
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" id="femail" placeholder="ali@gmail.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" id="fsubject" placeholder="Job Opportunity / Project Work" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="fmessage" placeholder="Assalam o Alaikum! I would like to..."></textarea>
+        </div>
+        <button class="btn-submit" id="submitBtn" onclick="sendMessage()">Send Message ✉️</button>
+        <div class="form-success" id="formSuccess">✅ Message sent! I'll reply soon. JazakAllah!</div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer><p>Designed & Built by <span class="gradient-text" style="font-weight:600;">Kaneez Fatima</span> &nbsp;•&nbsp; 2026</p></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
